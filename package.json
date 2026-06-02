@@ -1,0 +1,16 @@
+{
+  "name": "pencarian-skl",
+  "version": "1.0.0",
+  "description": "Aplikasi Web Pencarian SKL",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node generate-index.js && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
